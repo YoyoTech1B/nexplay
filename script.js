@@ -602,3 +602,12 @@ if (document.readyState === "loading") {
 } else {
     initializeNexplay();
 }
+
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("NEXPLAY: Service Worker activated"))
+      .catch((error) => console.error("NEXPLAY: Service Worker failed", error));
+  });
+}
