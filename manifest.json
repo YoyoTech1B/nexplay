@@ -1,0 +1,16 @@
+
+{
+  "name": "NEXPLAY — Your Entertainment Universe",
+  "short_name": "NEXPLAY",
+  "description": "Your free entertainment universe for movies and TV series.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050914",
+  "theme_color": "#071426",
+  "categories": [
+    "entertainment",
+    "video"
+  ]
+}
