@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#050914">
+    <meta name="description" content="Watch free public-domain classic movies on NEXPLAY.">
+
+    <title>NEXPLAY — Free Classics</title>
+
+    <link rel="stylesheet" href="classics.css">
+    <script src="classics.js" defer></script>
+</head>
+<body>
+
+    <header class="topbar">
+        <a class="brand" href="./">NEX<span>PLAY</span><b>▶</b></a>
+        <a class="back-link" href="./">← MAIN WEBSITE</a>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="eyebrow">THE NEXPLAY CLASSICS COLLECTION</span>
+            <h1>TIMELESS STORIES.<br><span>FREE TO WATCH.</span></h1>
+            <p>
+                Discover classic films with real playable streams.
+                No subscription. No account. No advertisements from NEXPLAY.
+            </p>
+            <div class="hero-tags">
+                <span>✦ PUBLIC-DOMAIN COLLECTION</span>
+                <span>✦ FREE STREAMING</span>
+            </div>
+        </section>
+
+        <section class="catalogue">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">AVAILABLE NOW</span>
+                    <h2>Free Classics</h2>
+                </div>
+                <span class="count">01 FILM</span>
+            </div>
+
+            <article class="film-card">
+                <div class="poster">
+                    <div class="poster-top">NEXPLAY CLASSICS</div>
+                    <div class="poster-title">THE<br>GENERAL</div>
+                    <div class="poster-bottom">BUSTER KEATON · 1926</div>
+                </div>
+
+                <div class="film-info">
+                    <span class="film-label">PUBLIC DOMAIN · 1926</span>
+                    <h3>The General</h3>
+                    <p class="metadata">1926 <span>•</span> Silent Comedy <span>•</span> 1h 18m</p>
+                    <p class="description">
+                        A railway engineer's beloved locomotive is stolen
+                        during the American Civil War. He sets out to rescue
+                        both his train and the woman he loves.
+                    </p>
+
+                    <button id="watch-button" class="watch-button">
+                        <span>▶</span> WATCH MOVIE
+                    </button>
+
+                    <p class="source-note">
+                        Hosted by Wikimedia Commons. Original source and
+                        copyright information are available below the player.
+                    </p>
+                </div>
+            </article>
+        </section>
+
+        <section id="player-section" class="player-section" hidden>
+            <div class="player-heading">
+                <div>
+                    <span class="eyebrow">NOW PLAYING</span>
+                    <h2>The General <span>(1926)</span></h2>
+                </div>
+                <button id="close-player" class="close-button">CLOSE ✕</button>
+            </div>
+
+            <div class="video-frame">
+                <video
+                    id="movie-player"
+                    controls
+                    playsinline
+                    preload="metadata"
+                >
+                    Your browser does not support HTML video.
+                </video>
+            </div>
+
+            <p id="player-status" class="player-status">
+                Preparing the movie stream...
+            </p>
+
+            <div class="source-panel">
+                <h3>ABOUT THIS STREAM</h3>
+                <p>
+                    This video is served by Wikimedia Commons, not stored
+                    on NEXPLAY or GitHub Pages.
+                </p>
+
+                <div class="source-links">
+                    <a
+                        href="https://commons.wikimedia.org/wiki/File:The_General_1926_720p.webm"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >ORIGINAL VIDEO &amp; LICENCE ↗</a>
+
+                    <a
+                        href="https://commons.wikimedia.org/wiki/File:The_General_1926_720p.webm#Licensing"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >COPYRIGHT INFORMATION ↗</a>
+                </div>
+
+                <p class="legal-note">
+                    Public-domain status may vary by country. Check the
+                    source's licensing information for your location.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand" href="./">NEX<span>PLAY</span><b>▶</b></a>
+        <p>YOUR ENTERTAINMENT. YOUR WORLD.</p>
+        <p>Free classics · Source-linked · No NEXPLAY advertisements</p>
+    </footer>
+
+</body>
+</html>
